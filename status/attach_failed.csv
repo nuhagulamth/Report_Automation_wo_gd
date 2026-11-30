@@ -1,2 +1,0 @@
-time,pdf,safe_to_retry,reason
-2026-11-30T06:06:30,5861701-Sachin_Shah.pdf,yes,PDF not attached. Stopped at step 4 check the Patient box now shows '<ID> - <Name>' (try 3): Locator expected to have Value 're.compile('^\\s*5861701\\s*-\\s*\\S')'
