@@ -1,2 +1,0 @@
-time,pdf,safe_to_retry,reason
-2026-11-30T05:06:30,5987701-Revathi_Narenthiran .pdf,yes,PDF not attached. Stopped at step A4 choose the category 'Lab Report': Locator.dispatch_event: Timeout 10000ms exceeded.
