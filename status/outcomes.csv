@@ -1,3 +1,0 @@
-time,patient_id,file,outcome,reason
-2026-12-01T10:22:15,5425901,5425901-Kushal_Kulkarni.xlsx,both_failed,Patient 5425901 could not be selected: the ID was typed in the Patient box but ICAPP did not open that patient (no suggestion appeared in the list for this ID). Check the ID exists in ICAPP and matche
-2026-12-01T10:25:04,5990201,5990201-Ujwala_Agnihotri.xlsx,both_failed,Patient 5990201 could not be selected: the ID was typed in the Patient box but ICAPP did not open that patient (no suggestion appeared in the list for this ID). Check the ID exists in ICAPP and matche
